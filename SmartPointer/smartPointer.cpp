@@ -22,6 +22,20 @@ int main() {
     std::cout << (second != nullptr) << '\n';
 
 
+    std::unique_ptr<int> num = std::make_unique<int>(50);
+
+    std::cout << "Value: " << *num << "\n";
+
+    *num = 150;
+
+    std::cout << "Value update: " << *num << "\n";
+
+    std::cout << "Address: " << num.get() << "\n";
+
+
+
+
+
 
     return 0;
 }
