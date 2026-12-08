@@ -1,22 +1,22 @@
-#include <memory>
-#include <print>
-#include <iostream>
+// #include <memory>
+// #include <print>
+// #include <iostream>
 
-int main() {
+// int main() {
 
-    int number{};
+//     int number{};
 
-    std::print("Enter number: ");
+//     std::print("Enter number: ");
 
-    std::cin >> number;
+//     std::cin >> number;
 
-    std::unique_ptr<int> userNumber = std::make_unique<int>(number);
+//     std::unique_ptr<int> userNumber = std::make_unique<int>(number);
 
-    std::print("Output: {}", *userNumber);
+//     std::print("Output: {}", *userNumber);
 
 
-    return 0;
-}
+//     return 0;
+// }
 
 
 
