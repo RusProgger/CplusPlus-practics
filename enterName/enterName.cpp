@@ -12,13 +12,12 @@ void localeRus() {
 
 bool isValidName(const std::string& name) {
     if(name.empty()) {
-        std::print("Ошибка, имя не должно быть пустым..");
         return false;
     }
 
     for(unsigned char sym_name : name) {
 
-        if(!isalpha(sym_name)) {
+        if(!std::isalpha(sym_name)) {
             return false;
         }
     }
