@@ -39,7 +39,13 @@ int main() {
 
     std::cin >> name;
 
+    // проверка
 
+    if(isValidName(name)) {
+        std::print("Ваше имя: {}", name);
+    } else {
+        std::print("Ошибка! Некорректный ввод!");
+    }
 
 
     return 0;
