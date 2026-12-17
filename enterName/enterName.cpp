@@ -15,6 +15,10 @@ bool isValidName(const std::string& name) {
         return false;
     }
 
+    if(name.length() < 3) {
+        return false;
+    }
+
     for(unsigned char sym_name : name) {
 
         if(!std::isalpha(sym_name)) {
