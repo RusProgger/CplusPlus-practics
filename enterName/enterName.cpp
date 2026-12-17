@@ -16,7 +16,7 @@ bool isValidName(const std::string& name) {
         return false;
     }
 
-    for(size_t char sym_name : name) {
+    for(unsigned char sym_name : name) {
 
         if(!isalpha(sym_name)) {
             return false;
