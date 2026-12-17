@@ -8,6 +8,25 @@ void localeRus() {
     SetConsoleOutputCP(CP_UTF8);
 }
 
+// Проверка на корректность
+
+bool isValidName(const std::string& name) {
+    if(name.empty()) {
+        std::print("Ошибка, имя не должно быть пустым..");
+        return false;
+    }
+
+    for(size_t char sym_name : name) {
+
+        if(!isalpha(sym_name)) {
+            return false;
+        }
+    }
+
+    return true;
+
+}
+
 int main() {
 
     // locale 
@@ -19,6 +38,8 @@ int main() {
     std::print("Введите ваше имя: ");
 
     std::cin >> name;
+
+
 
 
     return 0;
