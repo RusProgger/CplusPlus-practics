@@ -1,10 +1,18 @@
 #include <iostream>
 #include <print>
 #include <string>
+#include <windows.h>
+
+void localeRus() {
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+}
 
 int main() {
 
-    std::string name = 
+    std::string name;
+
+    std::print("");
 
 
     return 0;
