@@ -10,9 +10,15 @@ void localeRus() {
 
 int main() {
 
+    // locale 
+
+    localeRus();
+
     std::string name;
 
-    std::print("");
+    std::print("Введите ваше имя: ");
+
+    std::cin >> name;
 
 
     return 0;
