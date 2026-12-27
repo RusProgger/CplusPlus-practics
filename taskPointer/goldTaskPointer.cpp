@@ -2,17 +2,30 @@
 
 int main() {
 
-    int gold = 100;
-    int *ptr_gold = &gold;
+    // int gold = 100;
+    // int *ptr_gold = &gold;
 
-    std::print("{}\n", *ptr_gold);
+    // std::print("{}\n", *ptr_gold);
 
-    *ptr_gold = 500;
+    // *ptr_gold = 500;
 
-    std::print("Gold: {}\n", gold);
+    // std::print("Gold: {}\n", gold);
 
-    gold = 900;
+    // gold = 900;
 
-    std::print("{}\n", *ptr_gold);
+    // std::print("{}\n", *ptr_gold);
+
+    int a = 15;
+    int b = 30;
+
+    int *ptr_a = &a;
+
+    std::print("A: {}\n", *ptr_a);
+
+    std::print("A: {}\n", *ptr_a);
+
+    ptr_a = &b;
+
+    std::print("B: {}\n", *ptr_a);
 
 }
