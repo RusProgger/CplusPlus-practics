@@ -15,17 +15,31 @@ int main() {
 
     // std::print("{}\n", *ptr_gold);
 
+    // int a = 15;
+    // int b = 30;
+
+    // int *ptr_a = &a;
+
+    // std::print("A: {}\n", *ptr_a);
+
+    // std::print("A: {}\n", *ptr_a);
+
+    // ptr_a = &b;
+
+    // std::print("B: {}\n", *ptr_a);
+
     int a = 15;
     int b = 30;
 
-    int *ptr_a = &a;
+    int *ptr = &a;
 
-    std::print("A: {}\n", *ptr_a);
+    std::print("A: {}\n", *ptr);
 
-    std::print("A: {}\n", *ptr_a);
+    ptr = &b;
 
-    ptr_a = &b;
+    *ptr = 200;
 
-    std::print("B: {}\n", *ptr_a);
+    std::print("A: {}\n", a);
+    std::print("B: {}\n", b);
 
 }
