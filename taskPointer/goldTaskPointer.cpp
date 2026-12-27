@@ -51,7 +51,7 @@ int main() {
     ptr2 = &a;
     ptr1 = &b;
 
-    std::print("A: {}", *ptr1);
-    std::print("B: {}", *ptr2);
+    std::print("A: {}\n", *ptr1);
+    std::print("B: {}\n", *ptr2);
 
 }
