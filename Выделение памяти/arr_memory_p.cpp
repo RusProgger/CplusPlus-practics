@@ -22,10 +22,10 @@ int main() {
 
     std::vector<std::string> name {"Alex", "Dmitriy", "Ivan", "Kirill", "Denis"};
 
-   for (const std::string& a : name) {
+    for (const std::string& a : name) {
         std::cout << "Имя: " << a << std::endl;
 
-         for(int i = 0; i < arrMax; i++) {
+        for(int i = 0; i < arrMax; i++) {
             std::cout  << "  Число: " << arr[i] << std::endl;
         }
     }
