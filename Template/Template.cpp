@@ -4,8 +4,8 @@
 #include "colors.h";
 
 template <typename T>
- T add(T a, T b) {
-     return a + b;
+    T add(T a, T b) {
+    return a + b;
 }
 
 int main() {
