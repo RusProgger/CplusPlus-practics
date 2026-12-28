@@ -1,7 +1,7 @@
 ﻿#include <iostream>
 #include <thread>
 #include <chrono>
-#include "colors.h";
+#include "colors.h"
 
 template <typename T>
     T add(T a, T b) {
