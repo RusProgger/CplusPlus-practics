@@ -6,6 +6,9 @@
 
 class User {
     // определяем класс
+
+    private:
+        unsigned int balance;
     public:
         std::string name;
         int age;
