@@ -54,17 +54,25 @@ int main() {
     // std::print("A: {}\n", *ptr1);
     // std::print("B: {}\n", *ptr2);
 
-    int a = 10;
-    int b = 50;
+    // int a = 10;
+    // int b = 50;
 
-    int* ptr1 = &a;
-    int* ptr2 = &b;
+    // int* ptr1 = &a;
+    // int* ptr2 = &b;
 
-    *ptr1 = *ptr1 + *ptr2;
-    *ptr2 = *ptr1 - *ptr2;
-    *ptr1 = *ptr1 - *ptr2;
+    // *ptr1 = *ptr1 + *ptr2;
+    // *ptr2 = *ptr1 - *ptr2;
+    // *ptr1 = *ptr1 - *ptr2;
 
-    std::print("A: {}\n", *ptr1);
-    std::print("B: {}\n", *ptr2);
+    // std::print("A: {}\n", *ptr1);
+    // std::print("B: {}\n", *ptr2);
+
+
+    int a = 1000;
+
+    std::print("{}\n", &a);
+
+
+
 
 }
