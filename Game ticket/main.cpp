@@ -18,7 +18,6 @@ int main() {
     // c задержка на 900мс: 
     
     std::this_thread::sleep_for(std::chrono::milliseconds(900));
-   
     // Выводим вводимые данные в name;
     
     std::cout << name << std::endl;
