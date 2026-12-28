@@ -4,7 +4,7 @@
 
 int main() {
 
-     int time {0};
+    int time {0};
     std::cout << "Input number: ";
     std::cin >> time;
     
