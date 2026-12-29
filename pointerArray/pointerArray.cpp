@@ -15,9 +15,9 @@ int main() {
 
     // add for
 
-    for(int i = 0; i < 5; i++) {
-        std::cout << (*p)[i] << "\n";
-    }
+    // for(int i = 0; i < 5; i++) {
+    //     std::cout << (*p)[i] << "\n";
+    // }
 
 
     std::cin.get();
