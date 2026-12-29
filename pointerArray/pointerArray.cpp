@@ -22,7 +22,7 @@ int main() {
     // аналог 
 
     for (int i = 0; i < 5; i++) {
-        std::cout << *(*p + i) << std::endl;
+        std::cout << *(*p + i) << "\n";
     }
 
     std::cin.get();
