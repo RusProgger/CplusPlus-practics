@@ -13,6 +13,12 @@ int main() {
     // std::cout << (*p)[4] << std::endl;
     // std::cout << *(*p + 2) << std::endl;
 
+    // add for
+
+    for(int i = 0; i < 5; i++) {
+        std::cout << (*p)[i] << "\n";
+    }
+
 
     std::cin.get();
     return 0;
