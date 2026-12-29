@@ -4,7 +4,7 @@ int main() {
 
     // Создадим массив из 5 элементов
 
-    int arr[] = {5, 3, 1, 4, 2};
+    int arr[5] = {5, 3, 1, 4, 2};
 
     int *arrs = arr;
 
@@ -31,9 +31,11 @@ int main() {
 
     std::cout << "\n\n ---------- For ----------\n\n";
 
-    for(int i = 0; i < sizeof(arr) \ sizeof(arr[]); i++) {
+    for(int i = 0; i < sizeof(arr) / sizeof(arr[0]); i++) {
         std::cout << arr[i] << " ";
     }
+
+    
 
     // pause
     std::cin.get();
