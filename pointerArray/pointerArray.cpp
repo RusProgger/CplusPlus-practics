@@ -19,6 +19,9 @@ int main() {
     //     std::cout << (*p)[i] << "\n";
     // }
 
+    // аналог 
+
+    
 
     std::cin.get();
     return 0;
