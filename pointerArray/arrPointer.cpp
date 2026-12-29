@@ -12,6 +12,11 @@ int main() {
 
     std::cout << *arrs << "\n";
 
+    // перемещаем указатель;
+
+    arrs += 2;
+
+    std::cout << *arrs << "\n"; // вывод 1
 
     // pause
     std::cin.get();
