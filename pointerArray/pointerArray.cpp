@@ -6,7 +6,12 @@ int main() {
 
     int *p = &arrs;
 
-    
+    int (*p2)[5] = &arrs;
+
+    std::cout << **p << std::endl;
+    std::cout << (*p)[2] << std::endl;
+    std::cout << (*p)[4] << std::endl;
+    std::cout << *(*p + 2) << std::endl;
 
 
     std::cin.get();
