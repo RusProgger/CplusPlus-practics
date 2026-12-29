@@ -35,7 +35,15 @@ int main() {
         std::cout << arr[i] << " ";
     }
 
-    
+    std::cout << "\n\n ---------- For pointer ----------\n\n";
+
+    // Сбрасываем указатель
+
+    arrs = arr;
+
+    for(int i = 0; i < 5; i++) {
+        std::cout << *(arrs + i) << " ";
+    }
 
     // pause
     std::cin.get();
