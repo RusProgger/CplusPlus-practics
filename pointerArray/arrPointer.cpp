@@ -18,6 +18,8 @@ int main() {
 
     std::cout << *arrs << "\n"; // вывод 1
 
+    
+
     // pause
     std::cin.get();
 
