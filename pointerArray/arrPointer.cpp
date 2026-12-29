@@ -31,7 +31,9 @@ int main() {
 
     std::cout << "\n\n ---------- For ----------\n\n";
 
-    
+    for(int i = 0; i < sizeof(arr) \ sizeof(arr[]); i++) {
+        std::cout << arr[i] << " ";
+    }
 
     // pause
     std::cin.get();
