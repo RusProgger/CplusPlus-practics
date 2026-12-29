@@ -18,6 +18,14 @@ int main() {
 
     std::cout << *arrs << "\n"; // вывод 1
 
+    arrs -= 1;
+
+    std::cout << *arrs << "\n";
+
+    arrs += 3;
+
+    std::cout << *arrs << "\n"; // вывод 2 (последний элемент в массиве)
+
     
 
     // pause
