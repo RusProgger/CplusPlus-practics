@@ -42,7 +42,7 @@ int main() {
     arrs = arr;
 
     for(int i = 0; i < 5; i++) {
-        std::cout << *(arrs + i) << " ";
+        std::cout << "Array: " << *(arrs + i) << " ";
     }
 
     // pause
