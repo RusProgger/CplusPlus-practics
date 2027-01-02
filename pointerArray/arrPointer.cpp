@@ -47,6 +47,8 @@ int main() {
     }
 
     // pause
+
+    std::cout << "Enter to exit...";
     std::cin.get();
 
     return 0;
