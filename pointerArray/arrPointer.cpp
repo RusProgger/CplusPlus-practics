@@ -1,4 +1,5 @@
 #include <iostream>
+#include <algorithm>
 
 int main() {
 
@@ -42,7 +43,7 @@ int main() {
     arrs = arr;
 
     for(int i = 0; i < 5; i++) {
-        std::cout << "Array: " << *(arrs + i) << " ";
+        std::cout << "Array: " << *(arrs + i) << "\n";
     }
 
     // pause
